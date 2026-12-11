@@ -28,7 +28,7 @@ const benefits = [
   },
   {
     icon: Award,
-    title: "Сертифицированные мастера",
+    title: "Мастера",
     description: "Профессиональная команда",
   },
 ];
